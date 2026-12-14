@@ -41,9 +41,8 @@ The number of publications changed as follows:
 
 The `final_dataset.csv` file contains 46 publications:
 
-- 33 conference papers;
+- 34 conference papers;
 - 12 journal articles;
-- 1 book section.
 
 Distribution by publication year:
 
@@ -105,75 +104,6 @@ The source folders contain two categories of files:
 
 - `initial_dataset_*`: results obtained from the initial queries;
 - `*_*.csv`: filtered or exported files derived from the initial results.
-
-The formats may differ according to the metadata made available by each database.
-
-## Usage
-
-The data can be opened in a spreadsheet application or loaded with Python:
-
-```python
-import pandas as pd
-
-dataset = pd.read_csv("final_dataset.csv")
-print(dataset.shape)
-print(dataset[["Author", "Title", "Publication Year", "Url"]].head())
-```
-
-To create an analysis-ready cleaned copy:
-
-```python
-dataset = pd.read_csv("final_dataset.csv")
-dataset = dataset.drop_duplicates(subset=["Title", "Publication Year"])
-dataset.to_csv("mobile_money_security_dataset_clean.csv", index=False)
-```
-
-## Example Research Questions
-
-- What threats affect mobile money systems?
-- Which authentication mechanisms are used?
-- Which techniques detect fraud and anomalous transactions?
-- How does cryptography protect mobile payments?
-- What are the principal vulnerabilities affecting users, operators, and networks?
-- What methods are proposed to combat phishing and smishing?
-- What limitations characterize existing solutions?
-- Which research gaps remain open?
-
-## Example Data Extraction Framework
-
-For a review article, publications can be classified using several dimensions:
-
-- publication year;
-- bibliographic database or source;
-- publication type;
-- geographical region;
-- target stakeholder: user, merchant, operator, or financial institution;
-- attack type: fraud, malware, impersonation, phishing, or insider attack;
-- proposed technology: cryptography, blockchain, biometrics, machine learning, or multifactor authentication;
-- evaluation method: formal analysis, experiment, empirical study, performance test, or field study;
-- security objective or threat: confidentiality, integrity, authentication, traceability, anonymity, or availability.
-
-## Limitations
-
-- Metadata may be incomplete across bibliographic exports.
-- Some abstracts are missing and metadata formats are not fully normalized.
-- The repository does not yet contain a detailed search protocol or an extraction report.
-- The raw files do not, by themselves, provide a complete record of database query strings.
-- Inclusion and exclusion decisions must be documented and justified in the final review methodology.
-
-## Suggested SLR Report Structure
-
-1. Introduction and mobile money context.
-2. Review objectives and research questions.
-3. Research protocol.
-4. Databases and search queries.
-5. Identification, deduplication, and screening process.
-6. Inclusion and exclusion criteria.
-7. Data extraction.
-8. Classification of threats and countermeasures.
-9. Results synthesis.
-10. Discussion of trends, limitations, and future work.
-11. Conclusion.
 
 ## Privacy and Ethics
 
