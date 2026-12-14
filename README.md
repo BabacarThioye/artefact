@@ -1,53 +1,53 @@
 # Systematic Literature Review: Mobile Money Security
 
-Ce dépôt contient les données bibliographiques utilisées pour une revue systématique de la littérature (SLR) portant sur la sécurité du mobile money, des portefeuilles électroniques et des paiements mobiles.
+This repository contains the bibliographic data used for a systematic literature review (SLR) on mobile money, electronic wallet, and mobile payment security.
 
-L’objectif est de recenser les menaces, attaques, vulnérabilités, mécanismes de protection, technologies de détection et solutions proposées dans la recherche scientifique. Les thèmes abordés comprennent notamment l’authenticité et l’identité, la cryptographie, les transactions, l’anonymat, la fraude, l’usurpation d’identité, le smishing, les e-wallets, le machine learning et la blockchain.
+The objective is to identify threats, attacks, vulnerabilities, protection mechanisms, detection technologies, and proposed solutions reported in scientific research. Relevant topics include authentication and identity, cryptography, transactions, anonymity, fraud, impersonation, smishing, e-wallets, machine learning, and blockchain.
 
-## Contenu du dépôt
+## Repository Content
 
-| Fichier ou dossier | Description |
+| File or folder | Description |
 |---|---|
-| `final_dataset.csv` | Corpus final retenu pour la revue : 46 publications. |
-| `final_dataset_before_snowballing.csv` | Corpus avant l’étape de boule de neige : 45 publications. |
-| `dataset_after_screening.csv` | Publications conservées après présélection, sur la base du titre et du résumé : 388 publications. |
-| `IEEE/` | Résultats initiaux et fichiers candidats provenant de IEEE Xplore. |
-| `acm/` | Résultats initiaux et fichiers candidats provenant de ACM Digital Library. |
-| `springer/` | Résultats initiaux et fichiers candidats provenant de SpringerLink. |
-| `Sci. D/` | Résultats initiaux et fichiers candidats provenant de ScienceDirect. |
+| `final_dataset.csv` | Final corpus selected for the review: 46 publications. |
+| `final_dataset_before_snowballing.csv` | Corpus before the snowballing stage: 45 publications. |
+| `dataset_after_screening.csv` | Publications retained after title and abstract screening: 388 publications. |
+| `IEEE/` | Initial and candidate results from IEEE Xplore. |
+| `acm/` | Initial and candidate results from ACM Digital Library. |
+| `springer/` | Initial and candidate results from SpringerLink. |
+| `Sci. D/` | Initial and candidate results from ScienceDirect. |
 
-## Processus de sélection
+## Selection Process
 
-La constitution du corpus suit la démarche générale d’une revue systématique :
+The corpus was created following the general process of a systematic literature review:
 
-1. Recherche documentaire dans plusieurs bases scientifiques.
-2. Export des résultats initiaux.
-3. Consolidation des publications provenant des bases IEEE Xplore, ACM, SpringerLink et ScienceDirect.
-4. Suppression des doublons et présélection sur la base des titres et des résumés.
-5. Sélection finale des publications pertinentes.
-6. Analyse par boule de neige afin d’ajouter les travaux cités pertinents.
+1. Search several scientific databases.
+2. Export the initial search results.
+3. Consolidate publications from IEEE Xplore, ACM, SpringerLink, and ScienceDirect.
+4. Remove duplicates and screen publications based on titles and abstracts.
+5. Select the final set of relevant publications.
+6. Perform snowballing to identify additional relevant cited work.
 
-Le nombre de publications évolue ainsi au cours du processus :
+The number of publications changed as follows:
 
 ```text
-388 publications après le screening initial
-  -> 45 publications avant la boule de neige
-  -> 46 publications dans le corpus final
+388 publications after initial screening
+  -> 45 publications before snowballing
+  -> 46 publications in the final corpus
 ```
 
-> Remarque : aucun script de recherche, de déduplication ou de screening n’est actuellement fourni dans le dépôt. Les fichiers CSV représentent les résultats intermédiaires et finaux de ces étapes.
+> Note: The repository does not currently contain scripts for searching, deduplicating, or screening publications. The CSV files represent intermediate and final outputs from these stages.
 
-## Statistiques du corpus final
+## Final Corpus Statistics
 
-Le fichier `final_dataset.csv` contient 46 publications :
+The `final_dataset.csv` file contains 46 publications:
 
-- 33 conférences ;
-- 12 articles de revue ;
-- 1 section de livre.
+- 33 conference papers;
+- 12 journal articles;
+- 1 book section.
 
-Répartition par année :
+Distribution by publication year:
 
-| Année | Nombre de publications |
+| Year | Number of publications |
 |---|---:|
 | 2010 | 1 |
 | 2011 | 1 |
@@ -64,34 +64,34 @@ Répartition par année :
 | 2025 | 9 |
 | 2026 | 1 |
 
-## Jeux de données
+## Datasets
 
-### Corpus final
+### Final corpus
 
-Le fichier [`final_dataset.csv`](final_dataset.csv) contient les colonnes suivantes :
+The [`final_dataset.csv`](final_dataset.csv) file contains the following columns:
 
-| Colonne | Description |
+| Column | Description |
 |---|---|
-| `Key` | Identifiant unique de la référence. |
-| `Item Type` | Type de publication. |
-| `Publication Year` | Année de publication. |
-| `Author` | Auteur ou liste d’auteurs. |
-| `Title` | Titre de l’article. |
-| `Publication Title` | Revue ou conférence d’origine. |
-| `DOI` | Digital Object Identifier, lorsqu’il est disponible. |
-| `Url` | URL de la publication. |
-| `Abstract Note` | Résumé de la publication. |
-| `Date` | Date de publication ou mois de publication. |
-| `Language` | Langue lorsque cette information est disponible. |
-| `Manual Tags` | Étiquettes manuelles, lorsqu’elles ont été ajoutées. |
+| `Key` | Unique identifier for the reference. |
+| `Item Type` | Type of publication. |
+| `Publication Year` | Year of publication. |
+| `Author` | Author or list of authors. |
+| `Title` | Publication title. |
+| `Publication Title` | Source journal or conference. |
+| `DOI` | Digital Object Identifier, when available. |
+| `Url` | Publication URL. |
+| `Abstract Note` | Publication abstract. |
+| `Date` | Publication date or month. |
+| `Language` | Publication language, when available. |
+| `Manual Tags` | Manual tags, when added. |
 
-### Corpus avant boule de neige
+### Corpus before snowballing
 
-Le fichier [`final_dataset_before_snowballing.csv`](final_dataset_before_snowballing.csv) reprend la même structure que le corpus final. Il permet de mesurer les publications ajoutées lors de la phase de boule de neige.
+The [`final_dataset_before_snowballing.csv`](final_dataset_before_snowballing.csv) file has the same structure as the final corpus. It can be used to identify publications added during the snowballing phase.
 
-### Publications après screening
+### Publications after screening
 
-Le fichier [`dataset_after_screening.csv`](dataset_after_screening.csv) contient les colonnes suivantes :
+The [`dataset_after_screening.csv`](dataset_after_screening.csv) file contains:
 
 - `title`
 - `authors`
@@ -99,18 +99,18 @@ Le fichier [`dataset_after_screening.csv`](dataset_after_screening.csv) contient
 - `url`
 - `year`
 
-### Exports initiaux
+### Initial exports
 
-Les dossiers par source contiennent deux catégories de fichiers :
+The source folders contain two categories of files:
 
-- `initial_dataset_*` : résultats issus de la requête initiale ;
-- `*_*.csv` : fichiers filtrés ou exportés depuis ces premiers résultats.
+- `initial_dataset_*`: results obtained from the initial queries;
+- `*_*.csv`: filtered or exported files derived from the initial results.
 
-Les formats peuvent varier selon les informations disponibles dans chaque base bibliographique.
+The formats may differ according to the metadata made available by each database.
 
-## Utilisation
+## Usage
 
-Les données peuvent être consultées directement avec un tableur ou chargées avec Python :
+The data can be opened in a spreadsheet application or loaded with Python:
 
 ```python
 import pandas as pd
@@ -120,7 +120,7 @@ print(dataset.shape)
 print(dataset[["Author", "Title", "Publication Year", "Url"]].head())
 ```
 
-Pour construire une version prête à l’analyse :
+To create an analysis-ready cleaned copy:
 
 ```python
 dataset = pd.read_csv("final_dataset.csv")
@@ -128,55 +128,53 @@ dataset = dataset.drop_duplicates(subset=["Title", "Publication Year"])
 dataset.to_csv("mobile_money_security_dataset_clean.csv", index=False)
 ```
 
-## Questions de recherche possibles
+## Example Research Questions
 
-Exemples de questions pouvant guider l’analyse du corpus :
+- What threats affect mobile money systems?
+- Which authentication mechanisms are used?
+- Which techniques detect fraud and anomalous transactions?
+- How does cryptography protect mobile payments?
+- What are the principal vulnerabilities affecting users, operators, and networks?
+- What methods are proposed to combat phishing and smishing?
+- What limitations characterize existing solutions?
+- Which research gaps remain open?
 
-- Quelles menaces affectent les systèmes de mobile money ?
-- Quels mécanismes d’authentification sont utilisés ?
-- Quelles techniques détectent la fraude et les transactions anormales ?
-- Comment la cryptographie protège-t-elle les paiements mobiles ?
-- Quelles sont les principales vulnérabilités côté utilisateur, côté opérateur et côté réseau ?
-- Quels moyens sont proposés pour lutter contre le phishing et le smishing ?
-- Quelles limites caractérisent les solutions existantes ?
-- Quelles pistes de recherche restent encore ouvertes ?
+## Example Data Extraction Framework
 
-## Schémas d’analyse possibles
+For a review article, publications can be classified using several dimensions:
 
-Pour un article de revue, les publications peuvent être classées selon plusieurs dimensions :
+- publication year;
+- bibliographic database or source;
+- publication type;
+- geographical region;
+- target stakeholder: user, merchant, operator, or financial institution;
+- attack type: fraud, malware, impersonation, phishing, or insider attack;
+- proposed technology: cryptography, blockchain, biometrics, machine learning, or multifactor authentication;
+- evaluation method: formal analysis, experiment, empirical study, performance test, or field study;
+- security objective or threat: confidentiality, integrity, authentication, traceability, anonymity, or availability.
 
-- année de publication ;
-- base ou source bibliographique ;
-- type de publication ;
-- zone géographique ;
-- acteur visé : utilisateur, commerçant, opérateur ou institution financière ;
-- type d’attaque : fraude, malware, usurpation, phishing ou attaque interne ;
-- technologie proposée : cryptographie, blockchain, biométrie, machine learning ou authentification multifacteur ;
-- mode d’évaluation : analyse formelle, expérimentation, étude empirique, test de performance ou étude sur le terrain ;
-- menace ou objectif de sécurité : confidentialité, intégrité, authentification, traçabilité, anonymat ou disponibilité.
+## Limitations
 
-## Limites
+- Metadata may be incomplete across bibliographic exports.
+- Some abstracts are missing and metadata formats are not fully normalized.
+- The repository does not yet contain a detailed search protocol or an extraction report.
+- The raw files do not, by themselves, provide a complete record of database query strings.
+- Inclusion and exclusion decisions must be documented and justified in the final review methodology.
 
-- Les informations disponibles peuvent être incomplètes selon les exports bibliographiques.
-- Certains résumés sont absents ou certaines métadonnées ne sont pas normalisées.
-- Le dépôt ne contient pas encore de protocole de recherche détaillé ni de rapport d’extraction.
-- Les fichiers bruts ne permettent pas à eux seuls de reconstruire entièrement les chaînes de requêtes des bases.
-- L’inclusion et l’exclusion des études doivent être justifiées dans le texte méthodologique de l’article.
+## Suggested SLR Report Structure
 
-## Structure suggérée du rapport de SLR
-
-1. Introduction et contexte du mobile money.
-2. Objectifs et questions de recherche.
-3. Protocole de recherche.
-4. Bases utilisées et chaînes de recherche.
-5. Processus d’identification, d’élimination des doublons et de screening.
-6. Critères d’inclusion et d’exclusion.
-7. Extraction des données.
-8. Classification des menaces et contre-mesures.
-9. Synthèse des résultats.
-10. Discussion des tendances, limites et travaux futurs.
+1. Introduction and mobile money context.
+2. Review objectives and research questions.
+3. Research protocol.
+4. Databases and search queries.
+5. Identification, deduplication, and screening process.
+6. Inclusion and exclusion criteria.
+7. Data extraction.
+8. Classification of threats and countermeasures.
+9. Results synthesis.
+10. Discussion of trends, limitations, and future work.
 11. Conclusion.
 
-## Données personnelles et éthique
+## Privacy and Ethics
 
-Les fichiers ne contiennent pas de données financières ou personnelles réelles. Ils contiennent uniquement des métadonnées bibliographiques et des résumés scientifiques disponibles dans les bases de recherche.
+The files contain no real financial or personal data. They contain only bibliographic metadata and scientific abstracts available through research databases.
